@@ -526,7 +526,3 @@ Technical controls are important, but they are not sufficient on their own. User
 ## Source and attribution
 
 This Markdown document is a structured extraction and reorganization of the project presentation titled *Secure Email Communication System*, attributed on its cover to **M. Hassan Shaikh**. The original presentation contains 114 pages. The PDF itself is intentionally not required by this repository; the project content is documented here.
-
-## License
-
-No license was specified in the source presentation. Add an appropriate repository license before permitting others to reuse, modify, or redistribute this material.
